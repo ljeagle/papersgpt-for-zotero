@@ -3,8 +3,8 @@
     "papersgpt@papersgpt.com": {
       "updates": [
         {
-          "version": "3.1.6",
-          "update_link": "https://github.com/ljeagle/papersgpt-for-zotero/releases/download/papersgpt-v3.1.6/papersgpt-v3.1.6.xpi",
+          "version": "3.1.7",
+          "update_link": "https://github.com/ljeagle/papersgpt-for-zotero/releases/download/papersgpt-v3.1.7/papersgpt-v3.1.7.xpi",
           "applications": {
             "gecko": {
               "strict_min_version": "60.9",
@@ -13,8 +13,8 @@
           }
         },
         {
-          "version": "3.1.6",
-          "update_link": "https://github.com/ljeagle/papersgpt-for-zotero/releases/download/papersgpt-v3.1.6/papersgpt-v3.1.6.xpi",
+          "version": "3.1.7",
+          "update_link": "https://github.com/ljeagle/papersgpt-for-zotero/releases/download/papersgpt-v3.1.7/papersgpt-v3.1.7.xpi",
           "applications": {
             "zotero": {
               "strict_min_version": "6.999",
